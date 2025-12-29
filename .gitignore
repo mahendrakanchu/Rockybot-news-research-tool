@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Virtual env
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Notebooks with keys (optional)
+email_generator.ipynb
+tutorial_groq.ipynb
+
+# Vector DB
+vectorstore/

@@ -1,0 +1,21 @@
+# Core LangChain (modern split packages)
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-groq==0.1.5
+
+# LLM & embeddings
+sentence-transformers==5.2.0
+huggingface-hub>=0.20.0
+
+# Vector database
+faiss-cpu==1.7.4
+
+# Web app
+streamlit==1.39.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.66.0
